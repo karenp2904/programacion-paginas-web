@@ -1,0 +1,80 @@
+
+/* Sección de contacto */
+.contacto {
+  max-width: 600px;
+  margin: 3rem auto;
+  padding: 2rem;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.contacto h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #212529;
+}
+
+.contacto p {
+  color: #555;
+  margin-bottom: 2rem;
+}
+
+/* Campos del formulario */
+.formularioContacto {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.campo label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #212529;
+}
+
+.campo input,
+.campo textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.campo input:focus,
+.campo textarea:focus {
+  border-color: #800020; /* Vinotinto */
+  outline: none;
+}
+
+/* Botón */
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.btnPrimary {
+  background: #800020;
+  color: #fff;
+}
+
+.btnPrimary:hover {
+  background: transparent;
+  color: #800020;
+  border: 2px solid #800020;
+}

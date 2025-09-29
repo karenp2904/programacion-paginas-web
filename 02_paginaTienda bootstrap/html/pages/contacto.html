@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto - Mi Tiendita</title>
+  <link rel="stylesheet" href="../../css/otherStyle.css">
+  <link rel="stylesheet" href="../../css/contacto.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <nav>
+      <div class="paginas">
+        <a class="tituloPagina" href="../index.html">Mi Tiendita</a>
+        <ul class="listaPaginas">
+          <li><a class="paginaEnlace" href="./productos.html">Productos</a></li>
+          <li><a class="paginaEnlace" href="./contacto.html">Contacto</a></li>
+          <li><a class="paginaEnlace" href="./carrito.html">Carrito</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- FORMULARIO DE CONTACTO -->
+  <main class="contenedorPrincipal">
+    <section class="contacto">
+      <h2>Contáctanos</h2>
+      <p>Si tienes dudas, comentarios o deseas más información, completa el formulario y nos pondremos en contacto contigo.</p>
+
+      <form class="formularioContacto" action="#" method="post">
+        <div class="campo">
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+        </div>
+        
+        <div class="campo">
+          <label for="email">Correo electrónico</label>
+          <input type="email" id="email" name="email" placeholder="Tu correo" required>
+        </div>
+        
+        <div class="campo">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje..." required></textarea>
+        </div>
+        
+        <button type="submit" class="btn btnPrimary">Enviar Mensaje</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 Mi Tiendita - Todos los derechos reservados</p>
+  </footer>
+</body>
+</html>

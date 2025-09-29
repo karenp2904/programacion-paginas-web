@@ -1,0 +1,104 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f8f9fa;
+  margin: 0;
+}
+
+/* Sección carrito */
+.carrito {
+  max-width: 900px;
+  margin: 3rem auto;
+  padding: 2rem;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+}
+
+.carrito h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  text-align: center;
+  color: #212529;
+}
+
+/* Tabla del carrito */
+.tablaCarrito {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 2rem;
+}
+
+.tablaCarrito th {
+  background: #800020;
+  color: #fff;
+  padding: 12px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.tablaCarrito td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+.tablaCarrito input[type="number"] {
+  width: 60px;
+  padding: 6px;
+  text-align: center;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+/* Botón eliminar */
+.btnEliminar {
+  background: #e63946;
+  border: none;
+  color: #fff;
+  font-size: 1rem;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.btnEliminar:hover {
+  background: #a3202e;
+}
+
+/* Resumen */
+.resumenCarrito {
+  text-align: right;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #212529;
+}
+
+.total {
+  color: #800020; /* vinotinto */
+}
+
+/* Botón principal */
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  border: none;
+  margin-top: 1rem;
+}
+
+.btnPrimary {
+  background: #800020;
+  color: #fff;
+}
+
+.btnPrimary:hover {
+  background: transparent;
+  color: #800020;
+  border: 2px solid #800020;
+}
+

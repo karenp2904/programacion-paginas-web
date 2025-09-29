@@ -1,0 +1,4 @@
+HAY DOS FORMAS DE GUARDAR INOFORMACIÓN
+- GET: Se muestra/obtiene toda la información
+- POST: Envía información cuando recibe confirmación del servidor
+

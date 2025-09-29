@@ -1,0 +1,102 @@
+/* Reset simple */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #88a4cf;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px;
+}
+
+/* Contenedor del formulario */
+.form-container {
+  background: #fff;
+  padding: 5%;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  width: 370px;
+  margin: 20px;
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  
+    background-size: cover;
+}
+
+.form-container h2 {
+  margin-bottom: 20px;
+  margin: 20px;
+  text-align: center;
+  color: #333;
+}
+
+/* Inputs */
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+  color: #444;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus,
+select:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 6px rgba(74, 144, 226, 0.3);
+}
+
+/* Botón */
+.btn {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  background: #4a90e2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #357abd;
+}
+
+/* Género y suscripción */
+.gender,
+.subscribe label{
+  font-size: 12px;
+  width: 100%;
+  display: inline-block;
+
+}
+
+.gender label {
+  margin-right: 15px; /* separa las opciones */
+}
+
+
+.gender input,
+.subscribe input {
+  margin-right: 4px;
+}
+
+
+/* Ejemplo de tu <article class="rojo"> */
+.rojo {
+  width: 100px;
+  height: 100px;
+  background: crimson;
+  margin-top: 30px;
+  border-radius: 10px;
+}

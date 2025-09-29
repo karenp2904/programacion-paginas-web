@@ -1,0 +1,100 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+h1{font-size: 3rem;}
+h2{ font-size: 2.5rem;}
+h3{ font-size: 2rem;}
+h4{ font-size: 1.5rem;}
+h5{ font-size: 1rem;}
+
+header{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #212329;
+    background-color: #f8f9fa;
+    position: sticky;
+}
+nav{
+    padding: 1% 10% 1% 10% ;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    min-height: 64px;
+}
+
+.tituloPagina{
+    text-decoration: none;
+}
+
+.paginas{
+    margin-left: flex;
+    display: flex;
+    gap: 100px;
+}
+
+.listaPaginas{
+    list-style: none;
+    display: flex;
+    gap: 16px;
+    margin: 0 0 0 auto;
+    padding: 0;
+}
+
+.paginaEnlace{
+    font-weight: 600;
+    color: #212529;
+    text-decoration: none;
+}
+
+.contenedorPrincipal{
+    padding: 0 10%;
+}
+
+.hero{
+    position: relative;
+    overflow: hidden;
+    color: #141414;
+    background: #111010;
+    height: 68vh;
+    background-image: url(https://previews.123rf.com/images/zagar900/zagar9002108/zagar900210800065/174182743-pattern-payment-in-an-online-store-and-online-shopping-background-for-textiles-or-substrates-with.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+hero::after{
+    content: "";
+    position: absolute;
+    
+}
+
+.innerHero{
+    position: relative;
+    z-index: 1;
+    padding: 10%;
+    text-align: center;
+
+}
+
+.btn{
+    display: inline-block;
+    padding: 10px 16px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0 0.5s ease;
+    user-select: none;
+}
+.btn:active{
+    transform: translateY(1px);
+}
+
+.btnPrimary{
+    
+    background: #262626;
+    border-color: #f8f9fa;
+    color: #f8f9fa;
+    
+}
+

@@ -1,0 +1,130 @@
+/* General */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fff;
+}
+
+/* Navbar */
+.navbar {
+  background: #0a7700;
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 20px;
+  align-items: center;
+}
+
+.navbar .nav-left a {
+  color: white;
+  margin-right: 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navbar .nav-left a.active {
+  color: #00ff00;
+}
+
+.navbar .nav-left a.disabled {
+  color: #ccc;
+  pointer-events: none;
+}
+
+.navbar .nav-right input {
+  padding: 5px 10px;
+  border-radius: 5px;
+  border: none;
+}
+
+/* Steps */
+.steps {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 30px 0;
+}
+
+.step {
+  text-align: center;
+  margin: 0 10px;
+}
+
+.step span {
+  display: inline-block;
+  background: gray;
+  color: white;
+  border-radius: 50%;
+  padding: 10px 15px;
+  font-weight: bold;
+}
+
+.step.active span {
+  background: #0a7700;
+}
+
+.line {
+  width: 50px;
+  height: 2px;
+  background: gray;
+}
+
+/* Products */
+.products {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 20px auto;
+  max-width: 900px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  overflow: hidden;
+  width: 200px;
+  text-align: center;
+}
+
+.img {
+  background: #557755;
+  color: white;
+  padding: 40px 0;
+  font-weight: bold;
+}
+
+.card-body {
+  padding: 10px;
+  background: #f7f7f7;
+}
+
+.card-body h4 {
+  margin: 5px 0;
+}
+
+.card-body p {
+  margin: 0;
+  color: gray;
+}
+
+/* Pagination */
+.pagination {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.pagination a {
+  border: 1px solid #ccc;
+  padding: 8px 12px;
+  margin: 0 3px;
+  text-decoration: none;
+  color: black;
+  border-radius: 4px;
+}
+
+.pagination a.active {
+  background: #0a7700;
+  color: white;
+}
